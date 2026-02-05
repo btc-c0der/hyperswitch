@@ -110,7 +110,7 @@ sha2 = "0.10.8"
 strum = { version = "0.26", features = ["derive"] }
 tera = "1.19.1"
 thiserror = "1.0.58"
-time = { version = "0.3.35", features = ["serde", "serde-well-known", "std", "parsing", "serde-human-readable"] }
+time = { version = "0.3.47", features = ["serde", "serde-well-known", "std", "parsing", "serde-human-readable"] }
 tokio = { version = "1.37.0", features = ["macros", "rt-multi-thread"] }
 totp-rs = { version = "5.5.1", features = ["gen_secret", "otpauth"] }
 tracing-futures = { version = "0.2.5", features = ["tokio"] }
@@ -159,7 +159,7 @@ awc = { version = "3.4.0", features = ["rustls"] }
 derive_deref = "1.1.1"
 rand = "0.8.5"
 serial_test = "3.0.0"
-time = { version = "0.3.35", features = ["macros"] }
+time = { version = "0.3.47", features = ["macros"] }
 tokio = "1.37.0"
 wiremock = "0.6.0"
 
